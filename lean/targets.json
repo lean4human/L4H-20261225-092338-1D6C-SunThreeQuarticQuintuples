@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "5aac658f5ca09dd1bce3e236774971e2b047fa1b9ed8c2d43861f6a07466cb17",
-      "source": {
-        "revision": "d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
-        "path": "README.md",
-        "sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line ten, the three explicit quintuples following Conjecture two.",
-        "prior_credit": "Zhi-Wei Sun singled out these three examples after his second conjecture. The revision history records his choice of coefficients."
-      },
       "reading": {
         "en": {
           "statement": "Take any one of the following three ordered tuples.\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$",
@@ -35,7 +23,43 @@
           "title": "采用两种分母的三组四次幂与平方和",
           "value": "这三个例子考察分母和分子中的两个权重改变后，能否仍表示每个非负整数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+        "correspondence": {
+          "conclusion": "There are four nonnegative integers giving this index under the specified weights.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. Tuple membership fixes the coefficient order. Existential quantification follows the coefficient choice and the input.",
+          "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+          "hypotheses": "One of the explicitly listed positive coefficient tuples and an arbitrary nonnegative index.",
+          "reviewer": "site-review-tluUvSq7ZqLf_veFo--zuOSfton6XUbrGYBi0JHU8js",
+          "scope": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+          "source_statement": "Take any one of the following three ordered tuples.\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "3af70dfb86a41e7f54954a34e4e35389067ea7d831ca595a0efb3eb12560a93b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "68721b0b93156e0b5b68a8e664160480afbe9d270c9afd639bf332ef25d2731a"
+        },
+        "nonvacuity": "Every listed coefficient tuple consists of positive integers. Four zeros represent zero for every choice.",
+        "preparer": "site-publication-d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
+        "reviewer": "site-review-tluUvSq7ZqLf_veFo--zuOSfton6XUbrGYBi0JHU8js",
+        "source_sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f",
+        "target_digest": "5aac658f5ca09dd1bce3e236774971e2b047fa1b9ed8c2d43861f6a07466cb17"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line ten, the three explicit quintuples following Conjecture two.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun singled out these three examples after his second conjecture. The revision history records his choice of coefficients.",
+        "revision": "d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
+        "sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f"
+      },
+      "state": "ready",
+      "target_digest": "5aac658f5ca09dd1bce3e236774971e2b047fa1b9ed8c2d43861f6a07466cb17"
     }
   }
 }

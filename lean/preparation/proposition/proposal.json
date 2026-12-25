@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "each n = 0,1,2,...",
+      "id": "inputs",
+      "lean_fragment": "∀ n : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "x,y,z,w nonnegative integers",
+      "id": "witness",
+      "lean_fragment": "∃ x y z w : Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "tuples (a,b,c,d,m) of positive integers",
+      "id": "coeff",
+      "lean_fragment": "∀ a b c d m : Nat, (a, b, c, d, m) ∈",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "(1,1,4,2,3), (4,1,1,2,3) and (1,1,19,1,4900)",
+      "id": "choices",
+      "lean_fragment": "[(1, 1, 4, 2, 3), (4, 1, 1, 2, 3), (1, 1, 19, 1, 4900)]",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a*x^4 + b*y^2 + (c*z^4 + d*w^2)/m",
+      "id": "identity",
+      "lean_fragment": "m * n = m * (a * x ^ 4 + b * y ^ 2) + c * z ^ 4 + d * w ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
+  "reading": {
+    "en": {
+      "contribution": "These examples ask how changing the denominator and both weights affects universality.",
+      "credit": "Zhi-Wei Sun singled out these three examples after his second conjecture. The revision history records his choice of coefficients.",
+      "motivation": "The last choice requires exact division by a much larger denominator than the first two.",
+      "statement": "Take any one of the following three ordered tuples.\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$",
+      "title": "Three weighted sums of fourth powers and squares with two different denominators"
+    },
+    "zh": {
+      "contribution": "这三个例子考察分母和分子中的两个权重改变后，能否仍表示每个非负整数。",
+      "credit": "孙智伟在第二个猜想之后列举了这三组系数。修订记录记载了他的选择。",
+      "motivation": "最后一组要求分子能被远大于前两组分母的数整除。",
+      "statement": "任取下列三个有序五元组中的一个。\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\n对每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$",
+      "title": "采用两种分母的三组四次幂与平方和"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-092338-1D6C-SunThreeQuarticQuintuples",
+  "review_scope": {
+    "boundary_cases": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+    "correspondence": {
+      "conclusion": "There are four nonnegative integers giving this index under the specified weights.",
+      "correspondence": "Multiplication by the specified positive denominator enforces exact division. Tuple membership fixes the coefficient order. Existential quantification follows the coefficient choice and the input.",
+      "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+      "hypotheses": "One of the explicitly listed positive coefficient tuples and an arbitrary nonnegative index.",
+      "reviewer": "site-review-tluUvSq7ZqLf_veFo--zuOSfton6XUbrGYBi0JHU8js",
+      "scope": "Every listed choice is required. The index may be zero. There is no numerical cutoff.",
+      "source_statement": "Take any one of the following three ordered tuples.\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$"
+    },
+    "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+    "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+    "nonvacuity": "Every listed coefficient tuple consists of positive integers. Four zeros represent zero for every choice.",
+    "preparer": "site-publication-d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
+    "reviewer": "site-review-tluUvSq7ZqLf_veFo--zuOSfton6XUbrGYBi0JHU8js",
+    "source_sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f",
+    "target_digest": "5aac658f5ca09dd1bce3e236774971e2b047fa1b9ed8c2d43861f6a07466cb17"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line ten, the three explicit quintuples following Conjecture two.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun singled out these three examples after his second conjecture. The revision history records his choice of coefficients.",
+    "revision": "d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
+    "sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f"
+  },
+  "source_digest": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f",
+  "sources": {
+    "README.md": {
+      "sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef wishpool_target_prop : Prop :=\n  ∀ a b c d m : Nat, (a, b, c, d, m) ∈\n    ([(1, 1, 4, 2, 3), (4, 1, 1, 2, 3), (1, 1, 19, 1, 4900)] : List (Nat × Nat × Nat × Nat × Nat)) →\n    ∀ n : Nat, ∃ x y z w : Nat,\n      m * n = m * (a * x ^ 4 + b * y ^ 2) + c * z ^ 4 + d * w ^ 2\n",
+    "state": "preparing",
+    "target_digest": "5aac658f5ca09dd1bce3e236774971e2b047fa1b9ed8c2d43861f6a07466cb17"
+  },
+  "target_id": "proposition"
+}
