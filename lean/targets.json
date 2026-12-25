@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-092338-1D6C-SunThreeQuarticQuintuples",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5aac658f5ca09dd1bce3e236774971e2b047fa1b9ed8c2d43861f6a07466cb17",
+      "source": {
+        "revision": "d5998b6d3eadaa21ad6ae3cbe58944f07c1d787f",
+        "path": "README.md",
+        "sha256": "1fd2d0f657c2f0ca091e0ba0a1bd956388230a7d2745d462fe0377c01e3eef4f",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, line ten, the three explicit quintuples following Conjecture two.",
+        "prior_credit": "Zhi-Wei Sun singled out these three examples after his second conjecture. The revision history records his choice of coefficients."
+      },
+      "reading": {
+        "en": {
+          "statement": "Take any one of the following three ordered tuples.\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\nFor every nonnegative integer $n$, are there nonnegative integers $x,y,z,w$ such that\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$",
+          "title": "Three weighted sums of fourth powers and squares with two different denominators",
+          "value": "These examples ask how changing the denominator and both weights affects universality."
+        },
+        "zh": {
+          "statement": "任取下列三个有序五元组中的一个。\n$$(a,b,c,d,m)\\in\\{(1,1,4,2,3),(4,1,1,2,3),(1,1,19,1,4900)\\}.$$\n对每个非负整数 $n$，是否都存在非负整数 $x,y,z,w$ 满足\n$$n=ax^4+by^2+\\frac{cz^4+dw^2}{m}\\,?$$",
+          "title": "采用两种分母的三组四次幂与平方和",
+          "value": "这三个例子考察分母和分子中的两个权重改变后，能否仍表示每个非负整数。"
+        }
+      }
+    }
+  }
 }
